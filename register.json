@@ -1,5 +1,22 @@
 [
   {
+    "slug": "allkoenner",
+    "firma": "Allkoenner Bau",
+    "branche": "bau",
+    "vorlageBranche": "bau",
+    "vorlage": "v4",
+    "gebaut": "2026-12-16",
+    "bis": "2027-01-15",
+    "adresse": "https://allkoennerbau.de/",
+    "von": "nicolas@terminwerk-systeme.de",
+    "fakten": {
+      "ampel": "gruen",
+      "offen": [],
+      "gestrichen": 0,
+      "korrigiert": 0
+    }
+  },
+  {
     "slug": "gartenweiss",
     "firma": "Gartenweiss",
     "branche": "galabau",
